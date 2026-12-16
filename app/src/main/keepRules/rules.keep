@@ -1,0 +1,4 @@
+# Keep JNI entry points and their names.
+-keepclasseswithmembernames,includedescriptorclasses class * {
+    native <methods>;
+}
